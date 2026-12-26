@@ -17,7 +17,7 @@ internal static class GameReleaseTr
         ("Welcome to the console! You can safely use any command in the sandbox. Press (~) to exit.", "欢迎来到控制台！在沙盒中可以安全使用任何命令。按“~”退出。"),
         ("<color=#ff006a>WARNING: You used a cheat command. Achievements are disabled until you restart the game.</color>", "<color=#ff006a>警告：你使用了作弊命令。在重启游戏之前成就将被禁用。</color>"),
         ("<color=#ff006a>WARNING: This save was previously cheated. Achievements are disabled until you restart the game.</color>", "<color=#ff006a>警告：此存档此前被作弊修改过。在重启游戏之前成就将被禁用。</color>"),
-        ("Cannot find minibarrel on player..?", "在玩家身上找不到小型桶……？"),
+        ("Cannot find minibarrel on player..?", "在玩家身上找不到小型桶...？"),
     };
     public static readonly (string En, string Zh)[] ArgShort =
     {
@@ -38,11 +38,11 @@ internal static class GameReleaseTr
     {
         ("Created \"{0}\" at {1}.", "已在 {1} 处创建“{0}”。"),
         ("There are only {0} modifiers available, index {1} is invalid!", "可用的地层随机效果仅有 {0} 个，索引 {1} 无效！"),
+        ("A save file exists at \"{0}\", but it could not be parsed. The save is invalid or corrupted.\n{1}\n{2}", "存档文件“{0}”已存在，但无法解析。存档无效或已损坏。\n{1}\n{2}"),
     };
     public static readonly (string En, string Zh)[] ReleaseUi =
     {
         ("At the deciding moment", "决定性时刻"),
-        ("<color=\"red\">Save is corrupted!", "<color=\"red\">存档已损坏！"),
         ("   (ALMOST THERE)", "   （就快到了）"),
         ("   (RETURN--BASE)", "   （返回基地）"),
     };
@@ -55,5 +55,6 @@ internal static class GameReleaseTr
         ("With other creative assistance from goip (Connor Marr)\n<size=20><color=#9999>I worked on the game in mostly 2025, previously just doing fanart until Orson took interest in my work. I prototyped art for the game such as for earlier iterations of the death screen, among giving feedback for general creative design among thematic / narrative stuff. It’s been a privilege to help bring the game’s vision to light, and I look forward to maybe helping in another someday.", "其他创意协助：goip（Connor Marr）\n<size=20><color=#9999>我主要在 2025 年参与这款游戏的工作，此前只是画同人图，直到 Orson 对我的作品产生了兴趣。我为游戏做过美术原型，比如死亡画面的早期版本，也在整体创意设计、主题与叙事方面提供反馈。能帮忙把这款游戏的构想呈现出来是一种荣幸，也希望将来还有机会再出一份力。"),
         ("Thanks to everyone in the community who has followed along, shared thoughts, and supported the project along the way. Casualties: Unknown wouldn't be what it is without your support, and I'm grateful to have you.\n", "感谢社区里一路关注、分享想法并支持这个项目的每一个人。《未知伤亡》没有你们的支持就不会是今天这个样子，很感激有你们。\n"),
         ("Bonus thanks:\n- JimmyKing for coding help\n- Pocky for support\n- Multiple friends for playtesting and plush sprites\n- Griff & the community for writing help", "特别感谢：\n- JimmyKing 提供编码帮助\n- Pocky 的支持\n- 多位朋友参与试玩测试与玩偶贴图制作\n- Griff 与社区提供文案帮助"),
+        ("Localization help by Lockit QA:\n<size=80%>Michaël Lelièvre - Studio Director\nJean-Noël Guenot - Localization Director\nFelix Salmieri - Localization Project Manager\nDmitry Kornyukhov - Russian Review", "本地化协助：Lockit QA：\n<size=80%>Michaël Lelièvre - 工作室总监\nJean-Noël Guenot - 本地化总监\nFelix Salmieri - 本地化项目经理\nDmitry Kornyukhov - 俄语审校"),
     };
 }

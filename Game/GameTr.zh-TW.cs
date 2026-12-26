@@ -303,6 +303,29 @@ internal static class GameTrTw
         ("Deceased", "已死亡"),
         ("In the labs", "在實驗室中"),
     };
+    public static readonly (string En, string Zh)[] ItemWearSlots =
+    {
+        ("hat", "頭部"),
+        ("eyes", "眼部"),
+        ("mouth", "口部"),
+        ("blindfold", "眼罩"),
+        ("balaclava", "頭套"),
+        ("neck", "頸部"),
+        ("hands", "手部"),
+        ("arms", "手臂"),
+        ("wraps", "纏布"),
+        ("torso", "上衣"),
+        ("outertorso", "外套"),
+        ("torsofront", "腹部前側"),
+        ("belt", "腰部"),
+        ("thigh", "大腿"),
+        ("thighback", "大腿後側"),
+        ("knees", "膝部"),
+        ("feet", "腳部"),
+        ("back", "背部"),
+        ("bandolier", "子彈帶"),
+        ("shoulder", "肩部"),
+    };
     public static readonly (string En, string Zh)[] Shells =
     {
         ("Placeholder", "輸入命令（“help”查看命令列表）"),

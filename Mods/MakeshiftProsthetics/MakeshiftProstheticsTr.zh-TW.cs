@@ -828,6 +828,7 @@ internal static class MakeshiftProstheticsTrTw
         ("repair.guide.wire_slipped", "端子滑了出來。保持穩定，在插槽中心處鬆開它。"),
         ("repair.guide.wires_crossed", "觸電！彩色導線交叉了。先配好它們的顏色，再連接無標記的一對。"),
         ("repair.result.wires_done", "線路已維修。"),
+        ("repair.wiring.free_hand", "我需要另一側有能用的手才能修理這個。"),
         ("repair.result.wires_shock", "觸電！無標記的導線接反了。線路現已接通。"),
         ("repair.result.wires_unconfirmed", "無法確認線路維修結果。請先檢查肢體再試。"),
         ("repair.result.checking_wires", "正在檢查已維修的線路..."),
@@ -859,8 +860,8 @@ internal static class MakeshiftProstheticsTrTw
         ("module.makeshift_hook.description", "用於簡易臂底座的重型鉤手。可在石面上切割並勾掛。"),
         ("module.makeshift_hook.notes", "可裝於簡易底座。能切割並勾住牆面；會擋住底座的電池插槽。"),
         ("module.gripper.name", "夾持鉗"),
-        ("module.gripper.description", "用於簡易手臂的動力鉗爪。"),
-        ("module.gripper.notes", "可裝於簡易底座。抓握與相應的手部操作需要供電。用扳手拆卸。"),
+        ("module.gripper.description", "用於簡易或纜線手臂的動力鉗爪。"),
+        ("module.gripper.notes", "可裝於簡易或纜線底座。抓握與相應的手部操作需要供電。用扳手拆卸。"),
         ("module.pickaxe.name", "鎬配件"),
         ("module.pickaxe.description", "裝在手臂上的鎬，用於採礦與勾掛牆面。"),
         ("module.pickaxe.notes", "可裝於簡易底座。用空出的手臂揮擊採礦；勾掛牆面會消耗體力。無法再拿其他物品。"),
@@ -930,6 +931,8 @@ internal static class MakeshiftProstheticsTrTw
         ("modular.ui.visit_the_bazaar_specialist_or_earn_milky_s_trust_an_implant_tool", "前往集市技工處購買植入位點準備服務。"),
         ("modular.ui.prepare_site", "準備位點"),
         ("modular.ui.remove_bioaugment", "移除生物強化件"),
+        ("modular.bio.eject_short", "彈出"),
+        ("modular.bio.permanent", "永久植入物"),
         ("modular.ui.waking_impulse_10_brain_health", "喚醒衝動 — 10 點腦健康"),
         ("modular.ui.one_implant_is_tolerated_additional_implants_can_cause_cyberpsych", "一個植入物尚可耐受。更多植入物可能引發賽博精神病。智力 15 時自行手術是安全的。"),
         ("modular.ui.take", "拿取："),
@@ -1506,6 +1509,8 @@ internal static class MakeshiftProstheticsTrTw
         ("prosthetics_bridge.hatred_stage2.speech.emotional.04", "不——不，這身血肉還是我的！"),
         ("prosthetics_bridge.hatred_stage2.speech.emotional.05", "我在一具不屬於自己的身體裡醒過來了！"),
         ("prosthetics_bridge.hatred_stage2.speech.emotional.06", "把軟弱的地方割掉。全割掉！"),
+        ("module.gripper.description", "用於簡易手臂的動力鉗爪。"),
+        ("module.gripper.notes", "可裝於簡易底座。抓握與相應的手部操作需要供電。用扳手拆卸。"),
     };
     public static readonly (string En, string Zh)[] DemoKeys =
     {
@@ -1516,6 +1521,13 @@ internal static class MakeshiftProstheticsTrTw
     public static readonly (string En, string Zh)[] UiFormats =
     {
         ("{0}: None", "{0}：無"),
+    };
+    public static readonly (string En, string Zh)[] Alerts =
+    {
+        ("Cannot install this bioaugment.", "無法安裝這個生物強化件。"),
+        ("No empty chest implantation site is available.", "沒有可用的空置胸部植入位點。"),
+        ("This bioaugment is already installed.", "這個生物強化件已經裝上了。"),
+        ("This implant's Prosthetics effect is unavailable.", "這個植入物的假肢模組效果不可用。"),
     };
     public static readonly (string En, string Zh)[] Commands =
     {
@@ -1566,7 +1578,6 @@ internal static class MakeshiftProstheticsTrTw
         ("Item catalogue", "物品圖鑑"),
         ("Legacy mutation tests run on the host; arm bases and Modular actions support client requests.", "舊式變異測試在主機上運行；臂底座與模塊化操作支持客戶端請求。"),
         ("Makeshift DEBUG — Item catalogue ", "Makeshift 調試 — 物品圖鑑 "),
-        ("Makeshift Prosthetics DEBUG 1.0 | Modular equipment / Bazaar\nF3 compact | F4 hide | F6 page | Last: ", "Makeshift Prosthetics 調試 1.0 | 模塊化裝備 / 集市\nF3 緊湊 | F4 隱藏 | F6 翻頁 | 上次："),
         ("Modular equipment / Bazaar", "模塊化裝備 / 集市"),
         ("Physics: ", "物理："),
         ("Post-release dev diagnostics", "發佈後開發者診斷"),
@@ -1652,5 +1663,10 @@ internal static class MakeshiftProstheticsTrTw
         ("spawn wooden foot", "生成木質足"),
         ("spawn wooden jaw", "生成木質下頜"),
         ("summary failed: ", "統計失敗："),
+    };
+    public static readonly (string En, string Zh)[] HudFormats =
+    {
+        ("Makeshift Prosthetics DEBUG {0} | ", "Makeshift Prosthetics 調試 {0} | "),
+        ("Makeshift Prosthetics DEBUG {0} | Modular equipment / Bazaar\nF3 compact | F4 hide | F6 page | Last: ", "Makeshift Prosthetics 調試 {0} | 模塊化裝備 / 集市\nF3 緊湊 | F4 隱藏 | F6 翻頁 | 上次："),
     };
 }

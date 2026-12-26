@@ -142,6 +142,10 @@
     "newfirearms.command.reload.destroyed": "Reimported {0}; destroyed {1} existing gun(s), including their loaded ammunition. Spawn a new instance to test the new structure.",
     "newfirearms.command.reload.success": "Reimported {0}; refreshed {1} existing gun(s). Audio finishes loading asynchronously.",
     "newfirearms.command.reload.failed": "Could not reimport {0}: {1}",
+    "newfirearms.command.memory.description": "Show the runtime memory used by textures and audio clips loaded from disk by New Firearms and Gun Minigame.",
+    "newfirearms.command.memory.textures": "Textures ({0:N0}) — {1:N2} MiB ({2:N0} bytes)",
+    "newfirearms.command.memory.audio": "Audio clips ({0:N0}) — {1:N3} MiB estimated 32-bit PCM ({2:N0} bytes), {3:N0} bytes reported by Unity Profiler",
+    "newfirearms.command.memory.total": "Unity Profiler total — {0:N2} MiB ({1:N0} bytes)",
     "newfirearms.magazine.charge": "Battery charge: {0:0}%"
   }
 }

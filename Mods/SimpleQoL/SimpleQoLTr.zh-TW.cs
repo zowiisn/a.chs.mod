@@ -25,12 +25,14 @@ internal static class SimpleQoLTrTw
         ("gameseteqpprotectfavoritedrop", "保護收藏物品"),
         ("gameseteqpprotectfavoritedropdsc", "防止收藏的物品被快速丟棄。"),
         ("gameseteqpquickpickupenabled", "快速全部拾取"),
-        ("gameseteqpquickpickupenableddsc", "拾取設定範圍內的所有物品。"),
+        ("gameseteqpquickpickupenableddsc", "拾取附近物品，但不拾取已列入黑名單的物品。可通過黑名單按鈕或快捷鍵添加或移除物品類型。"),
         ("gameseteqpquickpickupkey", "快速全部拾取按鍵"),
         ("gameseteqpquickpickuprange", "快速全部拾取範圍"),
         ("gameseteqpquickpickuprangedsc", "設定 1~5 米的附近拾取範圍。"),
         ("gameseteqpquickpickupsort", "按效率收納"),
-        ("gameseteqpquickpickupsortdsc", "優先放入匹配物品標籤的專用容器，其次放入負重減免最好的容器。"),
+        ("gameseteqpquickpickupsortdsc", "跳過材料包。優先選擇匹配的專用揹包，其次選擇負重減免最好的揹包。"),
+        ("gameseteqppickupblacklistkey", "快速全部拾取 - 黑名單"),
+        ("gameseteqppickupblacklistkeydsc", "將鼠標懸停在物品上可切換該物品類型。可單獨綁定按鍵，或與 Ctrl、Alt、Shift 組合使用。Esc 取消；Backspace 恢復為 Shift + 收藏。"),
         ("gameseteqpturretwarningbeam", "炮塔射擊預警線"),
         ("gameseteqpturretwarningbeamdsc", "顯示一條紅線，延伸至最近的實體牆或炮塔的 200 單位射程為止。牆體發生變化時自動更新。"),
         ("gameseteqphiddentrapwarning", "隱藏陷阱警示燈"),
@@ -38,7 +40,7 @@ internal static class SimpleQoLTrTw
         ("gameseteqpscrapautomerge", "金屬廢料自動合併"),
         ("gameseteqpscrapautomergedsc", "自動合併金屬廢料至接近 90%，最高可合併至 97%。"),
         ("gameseteqpignoreattackrecoil", "無視攻擊後坐"),
-        ("gameseteqpignoreattackrecoildsc", "攻擊牆壁、磚塊或玻璃碎片時，本地玩家不再被向後推。"),
+        ("gameseteqpignoreattackrecoildsc", "防止攻擊後坐。可選擇“始終”或“蹲下時”。在地面蹲下可立即抑制後坐，此模式下空中後坐不受影響。"),
         ("gameseteqpworkouttimer", "鍛鍊時間預估"),
         ("gameseteqpworkouttimerdsc", "在鍛鍊中的角色頭頂顯示升到下一級力量/韌性所需的預計時間。他人的預估需要最近同步過的經驗值。"),
         ("gameseteqpworkouttimerothers", "顯示他人的鍛鍊計時"),
@@ -48,11 +50,17 @@ internal static class SimpleQoLTrTw
         ("gameseteqprapidhandcrank", "手搖快速充電"),
         ("gameseteqprapidhandcrankdsc", "手搖充電更快，並保留 50% 體力值。"),
         ("gameseteqpceilingturretrange", "頂置炮塔偵測預覽"),
-        ("gameseteqpceilingturretrangedsc", "顯示附近頂置炮塔的射擊扇形與進度條。顏色漸淡的邊緣並非安全距離界限。在 Together 聯機中，主機的進度條只顯示累計偵測時間，客戶端僅在炮塔開火時才能看到。"),
+        ("gameseteqpceilingturretrangedsc", "顯示附近頂置炮塔的射擊扇形與進度條。顏色漸淡的邊緣並非安全距離界限。在 Together 聯機中，進度條只顯示累計偵測時間；若該時間未發送給客戶端，客戶端只能看到開火閃光。"),
         ("gameseteqpcrystalhoverproperties", "懸停顯示水晶屬性"),
         ("gameseteqpcrystalhoverpropertiesdsc", "無需仔細檢查，懸停時即可在提示框中看到水晶的實際屬性。"),
         ("gameseteqpsuppresscrystalflash", "隱藏治癒與造物水晶的閃光"),
         ("gameseteqpsuppresscrystalflashdsc", "隱藏治癒與造物水晶觸發的屏幕閃光與殘影，不改變其效果。"),
+        ("gameseteqpmousebodyturn", "身體轉向鼠標"),
+        ("gameseteqpmousebodyturndsc", "即使站著不動，也會讓角色轉向鼠標光標所在的方向。"),
+        ("gameseteqpautofavoritefabric", "自動收藏布料物品"),
+        ("gameseteqpautofavoritefabricdsc", "自動收藏新獲得的布料物品（帆布除外），防止它們被用於製作撕裂的繃帶。仍可手動取消收藏。"),
+        ("gameseteqphealthsupplies", "醫療面板顯示醫療物資"),
+        ("gameseteqphealthsuppliesdsc", "在醫療面板中顯示隨身攜帶或穿戴的揹包裡的藥品、醫療工具，以及裝有受支持液體的容器。照常拖放操作即可。"),
     };
     public static readonly (string En, string Zh)[] WorkoutFragments =
     {
@@ -64,5 +72,24 @@ internal static class SimpleQoLTrTw
         ("/ RES ", "/ 韌性 "),
         ("Waiting for XP", "等待經驗數據"),
         ("No XP gain", "無經驗增長"),
+    };
+    public static readonly (string En, string Zh)[] RecoilModeLabels =
+    {
+        ("Always", "始終"),
+        ("While crouching", "蹲下時"),
+    };
+    public static readonly (string En, string Zh)[] LocalizeTexts =
+    {
+        ("Blacklist", "黑名單"),
+        ("Blacklisted", "已列入黑名單"),
+        ("Add items", "添加物品"),
+        ("Name / ID", "名稱 / ID"),
+        ("Search", "搜索"),
+        ("Shortcut: ", "快捷鍵："),
+        ("Click an item to add it.", "點擊物品即可添加。"),
+        ("Click an item to remove it.", "點擊物品即可移除。"),
+        ("No blocked items. Select Add items to start.", "未屏蔽任何物品。選擇“添加物品”即可開始。"),
+        ("No matching items.", "沒有匹配的物品。"),
+        ("Favorite", "收藏"),
     };
 }

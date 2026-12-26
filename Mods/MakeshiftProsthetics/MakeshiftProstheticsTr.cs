@@ -828,6 +828,7 @@ internal static class MakeshiftProstheticsTr
         ("repair.guide.wire_slipped", "端子滑了出来。保持稳定，在插槽中心处松开它。"),
         ("repair.guide.wires_crossed", "触电！彩色导线交叉了。先配好它们的颜色，再连接无标记的一对。"),
         ("repair.result.wires_done", "线路已维修。"),
+        ("repair.wiring.free_hand", "我需要另一侧有能用的手才能修理这个。"),
         ("repair.result.wires_shock", "触电！无标记的导线接反了。线路现已接通。"),
         ("repair.result.wires_unconfirmed", "无法确认线路维修结果。请先检查肢体再试。"),
         ("repair.result.checking_wires", "正在检查已维修的线路..."),
@@ -859,8 +860,8 @@ internal static class MakeshiftProstheticsTr
         ("module.makeshift_hook.description", "用于简易臂底座的重型钩手。可在石面上切割并勾挂。"),
         ("module.makeshift_hook.notes", "可装于简易底座。能切割并勾住墙面；会挡住底座的电池插槽。"),
         ("module.gripper.name", "夹持钳"),
-        ("module.gripper.description", "用于简易手臂的动力钳爪。"),
-        ("module.gripper.notes", "可装于简易底座。抓握与相应的手部操作需要供电。用扳手拆卸。"),
+        ("module.gripper.description", "用于简易或缆线手臂的动力钳爪。"),
+        ("module.gripper.notes", "可装于简易或缆线底座。抓握与相应的手部操作需要供电。用扳手拆卸。"),
         ("module.pickaxe.name", "镐配件"),
         ("module.pickaxe.description", "装在手臂上的镐，用于采矿与勾挂墙面。"),
         ("module.pickaxe.notes", "可装于简易底座。用空出的手臂挥击采矿；勾挂墙面会消耗体力。无法再拿其他物品。"),
@@ -930,6 +931,8 @@ internal static class MakeshiftProstheticsTr
         ("modular.ui.visit_the_bazaar_specialist_or_earn_milky_s_trust_an_implant_tool", "前往集市技工处购买植入位点准备服务。"),
         ("modular.ui.prepare_site", "准备位点"),
         ("modular.ui.remove_bioaugment", "移除生物强化件"),
+        ("modular.bio.eject_short", "弹出"),
+        ("modular.bio.permanent", "永久植入物"),
         ("modular.ui.waking_impulse_10_brain_health", "唤醒冲动 — 10 点脑健康"),
         ("modular.ui.one_implant_is_tolerated_additional_implants_can_cause_cyberpsych", "一个植入物尚可耐受。更多植入物可能引发赛博精神病。智力 15 时自行手术是安全的。"),
         ("modular.ui.take", "拿取："),
@@ -1506,6 +1509,8 @@ internal static class MakeshiftProstheticsTr
         ("prosthetics_bridge.hatred_stage2.speech.emotional.04", "不——不，这身血肉还是我的！"),
         ("prosthetics_bridge.hatred_stage2.speech.emotional.05", "我在一具不属于自己的身体里醒过来了！"),
         ("prosthetics_bridge.hatred_stage2.speech.emotional.06", "把软弱的地方割掉。全割掉！"),
+        ("module.gripper.description", "用于简易手臂的动力钳爪。"),
+        ("module.gripper.notes", "可装于简易底座。抓握与相应的手部操作需要供电。用扳手拆卸。"),
     };
     public static readonly (string En, string Zh)[] DemoKeys =
     {
@@ -1516,6 +1521,13 @@ internal static class MakeshiftProstheticsTr
     public static readonly (string En, string Zh)[] UiFormats =
     {
         ("{0}: None", "{0}：无"),
+    };
+    public static readonly (string En, string Zh)[] Alerts =
+    {
+        ("Cannot install this bioaugment.", "无法安装这个生物强化件。"),
+        ("No empty chest implantation site is available.", "没有可用的空置胸部植入位点。"),
+        ("This bioaugment is already installed.", "这个生物强化件已经装上了。"),
+        ("This implant's Prosthetics effect is unavailable.", "这个植入物的假肢模组效果不可用。"),
     };
     public static readonly (string En, string Zh)[] Commands =
     {
@@ -1566,7 +1578,6 @@ internal static class MakeshiftProstheticsTr
         ("Item catalogue", "物品图鉴"),
         ("Legacy mutation tests run on the host; arm bases and Modular actions support client requests.", "旧式变异测试在主机上运行；臂底座与模块化操作支持客户端请求。"),
         ("Makeshift DEBUG — Item catalogue ", "Makeshift 调试 — 物品图鉴 "),
-        ("Makeshift Prosthetics DEBUG 1.0 | Modular equipment / Bazaar\nF3 compact | F4 hide | F6 page | Last: ", "Makeshift Prosthetics 调试 1.0 | 模块化装备 / 集市\nF3 紧凑 | F4 隐藏 | F6 翻页 | 上次："),
         ("Modular equipment / Bazaar", "模块化装备 / 集市"),
         ("Physics: ", "物理："),
         ("Post-release dev diagnostics", "发布后开发者诊断"),
@@ -1652,5 +1663,10 @@ internal static class MakeshiftProstheticsTr
         ("spawn wooden foot", "生成木质足"),
         ("spawn wooden jaw", "生成木质下颌"),
         ("summary failed: ", "统计失败："),
+    };
+    public static readonly (string En, string Zh)[] HudFormats =
+    {
+        ("Makeshift Prosthetics DEBUG {0} | ", "Makeshift Prosthetics 调试 {0} | "),
+        ("Makeshift Prosthetics DEBUG {0} | Modular equipment / Bazaar\nF3 compact | F4 hide | F6 page | Last: ", "Makeshift Prosthetics 调试 {0} | 模块化装备 / 集市\nF3 紧凑 | F4 隐藏 | F6 翻页 | 上次："),
     };
 }

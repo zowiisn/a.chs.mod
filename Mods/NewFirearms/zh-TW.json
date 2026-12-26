@@ -142,6 +142,10 @@
     "newfirearms.command.reload.destroyed": "已重新導入 {0}；銷燬了 {1} 把現有槍械（含其已裝填的彈藥）。請生成一個新實例來測試新結構。",
     "newfirearms.command.reload.success": "已重新導入 {0}；刷新了 {1} 把現有槍械。音頻會在後臺異步加載完成。",
     "newfirearms.command.reload.failed": "無法重新導入 {0}：{1}",
+    "newfirearms.command.memory.description": "【New Firearms】顯示 New Firearms 與 Gun Minigame 從磁盤加載的紋理和音頻剪輯佔用的運行時內存。",
+    "newfirearms.command.memory.textures": "紋理（{0:N0}）— {1:N2} MiB（{2:N0} 字節）",
+    "newfirearms.command.memory.audio": "音頻剪輯（{0:N0}）— 估算 32 位 PCM 為 {1:N3} MiB（{2:N0} 字節），Unity Profiler 報告 {3:N0} 字節",
+    "newfirearms.command.memory.total": "Unity Profiler 總計 — {0:N2} MiB（{1:N0} 字節）",
     "newfirearms.magazine.charge": "電池電量：{0:0}%"
   }
 }

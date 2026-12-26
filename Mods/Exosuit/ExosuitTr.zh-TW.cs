@@ -547,7 +547,7 @@ internal static class ExosuitTrTw
         ("System online. Power: ", "系統上線。電力："),
         ("Heart tube injected (", "心臟導管已注射("),
         ("Power burst cooling: ", "能量爆發冷卻："),
-        ("...it wasn't enough. ", "...仍是不夠。"),
+        ("...it wasn't enough. ", "...還不夠。"),
         (" to summon the suit.", "召喚外骨骼。"),
         ("SHIT! WE LOST THE ", "媽的！我們失去了"),
         ("Shock delivered (", "電擊已施加("),

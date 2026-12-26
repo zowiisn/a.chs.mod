@@ -142,6 +142,10 @@
     "newfirearms.command.reload.destroyed": "已重新导入 {0}；销毁了 {1} 把现有枪械（含其已装填的弹药）。请生成一个新实例来测试新结构。",
     "newfirearms.command.reload.success": "已重新导入 {0}；刷新了 {1} 把现有枪械。音频会在后台异步加载完成。",
     "newfirearms.command.reload.failed": "无法重新导入 {0}：{1}",
+    "newfirearms.command.memory.description": "【New Firearms】显示 New Firearms 与 Gun Minigame 从磁盘加载的纹理和音频剪辑占用的运行时内存。",
+    "newfirearms.command.memory.textures": "纹理（{0:N0}）— {1:N2} MiB（{2:N0} 字节）",
+    "newfirearms.command.memory.audio": "音频剪辑（{0:N0}）— 估算 32 位 PCM 为 {1:N3} MiB（{2:N0} 字节），Unity Profiler 报告 {3:N0} 字节",
+    "newfirearms.command.memory.total": "Unity Profiler 总计 — {0:N2} MiB（{1:N0} 字节）",
     "newfirearms.magazine.charge": "电池电量：{0:0}%"
   }
 }

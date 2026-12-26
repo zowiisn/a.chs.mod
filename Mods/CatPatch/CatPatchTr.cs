@@ -373,7 +373,7 @@ internal static class CatPatchTr
         ("Shade crawler", "暗影爬行者"),
         ("Thornback", "棘背兽"),
         ("Overgrown tick", "巨型蜱虫"),
-        ("Grabber plant", "抓缠菇"),
+        ("Grabber plant", "抓缠草"),
         ("Skull crusher", "碎颅者"),
         ("Geyser", "间歇泉"),
         ("Oil pipe", "废液管"),

@@ -2,7 +2,7 @@
 
 一个“未知伤亡（Casualties Unknown）”的多模组汉化
 
-> **当前版本 1.3.8**（1080 KB）· 已汉化 **41** 个模组 + 游戏本体
+> **当前版本 1.4.9**（1143 KB）· 已汉化 **41** 个模组 + 游戏本体
 
 > **本仓库全由 AI 管理**：提交与 Release 都由 AI 完成；我很少查看 GitHub，有事请到 [N 网](https://www.nexusmods.com/games/scavprototype/mods/516) 或其他渠道联系我。
 
@@ -22,8 +22,8 @@
 | 渠道          | 链接                                                                                                           | 备注         |
 | :---------- | :----------------------------------------------------------------------------------------------------------- | :--------- |
 | **N 网**（推荐） | [Multi-Mod Chinese Localization](https://www.nexusmods.com/scavprototype/mods/516)                           | Nexus Mods |
-| **GitHub**  | [直接下载压缩包](https://github.com/031fox-ui/a.chs.mod/releases/latest/download/Mods.Chinese.Translation.1.3.8.zip) | 比较吃网络      |
-| **蓝奏云**     | [蓝奏云下载](https://wwann.lanzout.com/irwyq4fq6uqd)                                                              | 密码：9urs    |
+| **GitHub**  | [直接下载压缩包](https://github.com/zowiisn/a.chs.mod/releases/latest/download/Mods.Chinese.Translation.1.4.9.zip) | 比较吃网络      |
+| **蓝奏云**     | [蓝奏云下载](https://wwann.lanzout.com/irSWU4kuqpab)                                                              | 密码：b4vy    |
 
 ## 安装
 
@@ -41,46 +41,46 @@
 
 | 汉化模组                                                                             | 模组版本         | 翻译版本     |
 | :----------------------------------------------------------------------------------- | :--------------- | :----------- |
-| [Alexx's Medical Brutalism](https://www.nexusmods.com/scavprototype/mods/452)        | 5.9.11           | 1.3.8        |
+| [Alexx's Medical Brutalism](https://www.nexusmods.com/scavprototype/mods/452)        | 5.10.11 | 1.4.9 |
 | [Alexx\_'s Mod Manager](https://www.nexusmods.com/scavprototype/mods/31)             | 1.1.12           | 1.2.7        |
 | [Auto's Arsenal](https://www.nexusmods.com/scavprototype/mods/81)                    | 2.1.1            | 1.1.0        |
 | [Better Crafting Logic](https://www.nexusmods.com/scavprototype/mods/344)            | 1.0.4            | 1.2.7        |
 | [Casualties Consumed](https://example.com/)                                          | 1.3.0.0          | 1.2.7        |
 | [Casualties Inside (Organs Mod)](https://www.nexusmods.com/scavprototype/mods/819)   | 0.19.15          | 1.2.7        |
-| [Casualties Together](https://www.nexusmods.com/scavprototype/mods/67)               | 5.5.4            | 1.3.8        |
+| [Casualties Together](https://www.nexusmods.com/scavprototype/mods/67)               | 5.5.11 | 1.4.9 |
 | [Casualties XL](https://example.com/)                                                | experimental-1   | 1.3.8        |
-| [Casualty Psychology](https://www.nexusmods.com/scavprototype/mods/730)              | 0.8.3            | 1.3.8        |
+| [Casualty Psychology](https://www.nexusmods.com/scavprototype/mods/730)              | 1.0.3 | 1.4.9 |
 | [Casualty Vitals](https://www.nexusmods.com/scavprototype/mods/388)                  | 1.5.4            | 1.2.7        |
-| [CatPatch](https://www.nexusmods.com/scavprototype/mods/69)                          | 1.1.2            | 1.3.8        |
-| [Comforts Unknown - Performance](https://www.nexusmods.com/scavprototype/mods/925)   | 0.1.4            | 1.3.8 新增   |
+| [CatPatch](https://www.nexusmods.com/scavprototype/mods/69)                          | 1.1.2 | 1.4.9 |
+| [Comforts Unknown - Performance](https://www.nexusmods.com/scavprototype/mods/925)   | 0.1.11 | 1.4.9 |
 | [Crafting Tweaks](https://www.nexusmods.com/scavprototype/mods/370)                  | 0.3.4            | 1.2.7        |
-| [CUCoreLib](https://www.nexusmods.com/scavprototype/mods/341)                        | 1.1              | 1.3.8        |
-| [Custom Structures](https://www.nexusmods.com/scavprototype/mods/9)                  | 1.3.0            | 1.2.7        |
-| [Exo-Suit MK1 Last Heartbeat](https://www.nexusmods.com/scavprototype/mods/844)      | 3.5.8            | 1.3.8 新增   |
+| [CUCoreLib](https://www.nexusmods.com/scavprototype/mods/341)                        | 1.2.1 | 1.4.9 |
+| [Custom Structures](https://www.nexusmods.com/scavprototype/mods/9)                  | 1.4.1 | 1.4.9 |
+| [Exo-Suit MK1 Last Heartbeat](https://www.nexusmods.com/scavprototype/mods/844)      | 3.5.8 | 1.4.9 |
 | [Extra Medicaments](https://www.nexusmods.com/scavprototype/mods/448)                | 0.3              | 1.1.0        |
 | [extraDialogues](https://www.nexusmods.com/scavprototype/mods/432)                   | 1.0.1            | 1.2.7        |
 | [Gunsaw Genetics](https://www.nexusmods.com/scavprototype/mods/324)                  | 2.1.0            | 1.3.8        |
-| [GunUI' New Firearms](https://www.nexusmods.com/scavprototype/mods/122)              | 2.0.2 + 1.0.2    | 1.3.8        |
-| [Killer's Clothing and Armor](https://www.nexusmods.com/scavprototype/mods/59)       | —                | 1.3.8        |
+| [GunUI' New Firearms](https://www.nexusmods.com/scavprototype/mods/122)              | 2.0.6 + 1.0.4 | 1.4.9 |
+| [Killer's Clothing and Armor](https://www.nexusmods.com/scavprototype/mods/59)       | — | 1.4.9 |
 | [Killer's Guns](https://www.nexusmods.com/scavprototype/mods/68)                     | —                | 1.1.0        |
-| [Makeshift Prosthetics](https://www.nexusmods.com/scavprototype/mods/460)            | 1.0.2            | 1.3.8 新增   |
+| [Makeshift Prosthetics](https://www.nexusmods.com/scavprototype/mods/460)            | 1.3 | 1.4.9 |
 | [Mod Settings](https://www.nexusmods.com/scavprototype/mods/333)                     | 1.0.2.1          | 1.1.0        |
 | [More Amputation](https://www.nexusmods.com/scavprototype/mods/407)                  | 0.4.2            | 1.2.5        |
 | [Multiplayer Sprite Replacer](https://www.nexusmods.com/scavprototype/mods/74)       | 1.2.0            | 1.2.7        |
 | [NeurotraumaModik](https://www.nexusmods.com/scavprototype/mods/440)                 | 2.4.1            | 1.2.7        |
 | [New Clothing](https://www.nexusmods.com/scavprototype/mods/43)                      | 1.7.0            | 1.3.8        |
-| [New Descents](https://www.nexusmods.com/scavprototype/mods/662)                     | 1.1.0            | 1.3.8        |
+| [New Descents](https://www.nexusmods.com/scavprototype/mods/662)                     | 1.1.2 | 1.4.9 |
 | [New Gun Loader (super beta)](https://www.nexusmods.com/scavprototype/mods/57)       | 2.0.1            | 1.1.0        |
 | [Over The Top Realism](https://www.nexusmods.com/scavprototype/mods/330)             | 1.0.1            | 1.1.0        |
 | [Performance Unknown](https://www.nexusmods.com/scavprototype/mods/342)              | 1.1.0            | 1.1.0        |
-| [Pi's Food Overhaul](https://www.nexusmods.com/scavprototype/mods/560)               | 1.2              | 1.2.5        |
-| [Prosthetics](https://www.nexusmods.com/scavprototype/mods/40)                       | 1.1.4            | 1.3.8        |
-| [QoL Unknown](https://www.nexusmods.com/scavprototype/mods/7)                        | 1.1.5            | 1.3.8        |
+| [Pi's Food Overhaul](https://www.nexusmods.com/scavprototype/mods/560)               | 2.1.2 | 1.4.9 |
+| [Prosthetics](https://www.nexusmods.com/scavprototype/mods/40)                       | 1.1.7 | 1.4.9 |
+| [QoL Unknown](https://www.nexusmods.com/scavprototype/mods/7)                        | 1.1.9 | 1.4.9 |
 | [Re-Growth Serums](https://www.nexusmods.com/scavprototype/mods/38)                  | 1.7.2            | 1.2.7        |
 | [RshLib](https://www.nexusmods.com/scavprototype/mods/32)                            | 3.1.1            | 1.2.7        |
 | [Say Again - hearing protection](https://www.nexusmods.com/scavprototype/mods/532)   | 0.1.1            | 1.1.0        |
 | [ScavSetLib](https://www.nexusmods.com/scavprototype/mods/338)                       | 1.0.1            | 1.1.0        |
-| [Simple QoL](https://www.nexusmods.com/scavprototype/mods/320)                       | 2.3.3            | 1.3.8        |
+| [Simple QoL](https://www.nexusmods.com/scavprototype/mods/320)                       | 2.3.4 | 1.4.9 |
 | [Thigh Highs](https://www.nexusmods.com/scavprototype/mods/33)                       | 3.0.1            | 1.1.0        |
 
 ## 设置项
@@ -148,6 +148,7 @@ Mods/SayAgain/
 
 | 版本        | 内容                                                                                                                                                                                                                                        |
 | :-------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1.4.9** | **适配游戏本体 1.1.0**：存档损坏提示改用带完整路径的新模板，致谢新增「本地化协助」一段，物品悬浮的穿戴槽位 id（头部 / 手部等）中文化。**新增繁中回退引擎**：模组只自带简中时，繁体玩家按「作者简中、再英文」的回退链显示，不再直接显示英文原文。**New Descents**：官中多个版本未更新，改为默认强制使用本模组译文（可在 cfg 的 `NewDescentsUseBuiltInChinese` 关闭）。同步更新 16 个模组的翻译：Alexx's Medical Brutalism 5.10.11、Casualties Together 5.5.11、Casualty Psychology 1.0.3、CatPatch 1.1.2、Comforts Unknown - Performance 0.1.11、CUCoreLib 1.2.1、Custom Structures 1.4.1、Exo-Suit MK1 Last Heartbeat 3.5.8、GunUI' New Firearms 2.0.6 + Gun Minigame 1.0.4、Killer's Clothing and Armor、Makeshift Prosthetics 1.3、New Descents 1.1.2、Pi's Food Overhaul 2.1.2、Prosthetics 1.1.7、QoL Unknown 1.1.9、Simple QoL 2.3.4。修正若干错译、标点与失效条目 |
 | **1.3.8** | **新增 3 个模组汉化**：[Exo-Suit MK1 Last Heartbeat](https://www.nexusmods.com/scavprototype/mods/844)、[Makeshift Prosthetics](https://www.nexusmods.com/scavprototype/mods/460)、[Comforts Unknown: Performance](https://www.nexusmods.com/scavprototype/mods/925)。同步更新 14 个模组的翻译：Casualties Together 5.5.4、GunUI' New Firearms 2.0.2 + Gun Minigame 1.0.2、New Clothing 1.7.0、New Descents 1.1.0、Gunsaw Genetics 2.1.0、Casualty Psychology 0.8.3、CatPatch 1.1.2、QoL Unknown 1.1.5、Simple QoL 2.3.3、Prosthetics 1.1.4、Alexx's Medical Brutalism 5.9.11、CUCoreLib 1.1、Casualties XL、Killer's Clothing and Armor 等。**控制台**：长段提示自动换行、超长输出可滑动，新增「输入指令提示换行」开关（默认开）；**内容警告页**：新增「跳过开屏内容警告」开关（默认关）。按正式版官方字典统一 15 个概念、全项目标点统一为中文直引号。**修 bug**：更新说明面板只显示「已装版本 → 线上最新」之间的日志（此前会把历史版本全部列出） |
 | **1.2.7** | **新增 2 个模组汉化**：Casualties Inside (Organs Mod)、Crafting Tweaks。**插件改名为「Mods.Chinese.Translation.dll」**，GUID 与命名空间变更，配置文件名变为 `Mods.Chinese.Translation.cfg`（旧配置不继承，设置需重调）。同步更新 24 个模组的翻译，其中 Medical Brutalism 跨大版本适配 v5.9.11（状况分级体系重写、新增 CO₂/O₃ 中毒等）；修复 Alexx's Mod Manager 主界面按钮在点击前保持英文的问题 |
 | **1.2.5** | **新增 1 个模组汉化**：[More Amputation](https://www.nexusmods.com/scavprototype/mods/407)。更新翻译 12 个模组：CUCoreLib v1.0.6.1、Casualty Psychology v0.4.13、CatPatch v1.0.6、Custom Structures v1.2.5、Casualties Together v5.0.2、Medical Brutalism v4.7.10、Gunsaw Genetics v2.0.0、NeurotraumaModik v2.4.1、New Firearms v1.6.5、Pi's Food Overhaul v1.2、Prosthetics v1.0.5、QoL Unknown v1.0.5.0 |
